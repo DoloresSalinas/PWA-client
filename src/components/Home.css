@@ -1,0 +1,80 @@
+/* ======== CONTENIDO PRINCIPAL ======== */
+.main-content {
+  flex: 1;
+  padding: 1rem 2rem;
+}
+
+.main-content h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.loading {
+  text-align: center;
+}
+
+/* ======== GRID DE TARJETAS ======== */
+.grid-propiedades {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  justify-content: center;
+  align-items: start;
+}
+
+/* Pantallas grandes: máximo 2 columnas */
+@media (min-width: 900px) {
+  .grid-propiedades {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Pantallas pequeñas: 1 columna */
+@media (max-width: 600px) {
+  .grid-propiedades {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ======== TARJETAS ======== */
+.tarjeta {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  background-color: white;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tarjeta img {
+  max-height: 400px;     /* máximo 100px de alto */
+  max-width: 100%;       /* ancho proporcional dentro de la tarjeta */
+  object-fit: cover;     /* recorta la imagen si es necesario */
+  border-radius: 5px;    /* bordes ligeramente redondeados */
+  margin-bottom: 0.5rem; /* espacio entre la imagen y el texto */
+}
+
+.tarjeta:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.btn-ver {
+  background-color: #023E8A; /* color principal azul */
+  color: white;              /* texto blanco */
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;        /* bordes redondeados */
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.btn-ver:hover {
+  background-color: #0353A4; /* azul más claro al pasar el mouse */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+

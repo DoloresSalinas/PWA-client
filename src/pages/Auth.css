@@ -1,0 +1,76 @@
+/* Fondo y overlay */
+.auth-container {
+  position: relative;
+  min-height: 100vh;
+  background-image: url('https://images.pexels.com/photos/1268855/pexels-photo-1268855.jpeg'); /* reemplaza con tu imagen */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4); /* overlay semitransparente */
+}
+
+/* Card del formulario */
+.auth-card {
+  position: relative;
+  background-color: white;
+  padding: 2rem;
+  margin-left: 2rem;
+  margin-right: 2rem;
+  border-radius: 10px;
+  z-index: 1;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.auth-card h2 {
+  margin-bottom: 1.5rem;
+  color: #023E8A;
+}
+
+/* Inputs */
+.auth-card input {
+  width: 90%;
+  padding: 1rem 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+/* Botón */
+.auth-card button {
+  width: 60%;
+  padding: 0.7rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #023E8A;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.auth-card button:hover {
+  background-color: #0353A4;
+  transform: translateY(-2px);
+}
+
+/* Link para registro/login */
+.auth-card p {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.auth-card a {
+  color: #023E8A;
+  text-decoration: underline;
+}
